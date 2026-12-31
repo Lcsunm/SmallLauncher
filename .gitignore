@@ -22,6 +22,7 @@ captures/
 local.properties
 
 # Local signing credentials
+/build-release.cmd
 *.jks
 *.keystore
 *.p12
