@@ -1,0 +1,42 @@
+# Gradle and Android build outputs
+.gradle/
+.kotlin/
+**/build/
+**/out/
+**/release/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.idsig
+*.dex
+*.class
+
+# Android Studio and local SDK
+.idea/
+*.iml
+*.iws
+*.ipr
+local.properties
+
+# Local signing credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+key.properties
+.env
+.env.*
+
+# Logs and desktop metadata
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+desktop.ini

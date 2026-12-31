@@ -1,0 +1,4 @@
+<resources>
+    <item type="id" name="system_apps" />
+    <item type="id" name="activities" />
+</resources>

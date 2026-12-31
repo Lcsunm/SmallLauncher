@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">小桌面</string>
+    <string name="more">更多</string>
+    <string name="show_system">显示系统应用</string>
+    <string name="show_activities">显示活动列表</string>
+    <string name="activity_count" translatable="false">(%1$d)</string>
+    <string name="empty">没有可显示的应用</string>
+    <string name="cannot_open">该页面不允许外部打开</string>
+    <string name="unavailable">该页面不可用</string>
+    <string name="back_title">‹  %1$s</string>
+    <string name="package_manager">小桌面 · 应用管理</string>
+    <string name="install">安装</string>
+    <string name="update">更新</string>
+    <string name="uninstall">卸载</string>
+    <string name="install_title">安装应用</string>
+    <string name="update_title">更新应用</string>
+    <string name="uninstall_title">卸载应用</string>
+    <string name="protected_app">不能卸载小桌面或系统组件</string>
+    <string name="protected_update">请通过系统维护方式更新此应用</string>
+    <string name="delete_warning">卸载后将删除应用数据。</string>
+    <string name="permission_list">申请的权限</string>
+    <string name="missing_install">缺少系统安装权限。请检查小桌面是否已作为特权应用预装。</string>
+    <string name="missing_delete">缺少系统卸载权限。请检查小桌面是否已作为特权应用预装。</string>
+    <string name="restricted">当前用户的系统策略禁止此操作。</string>
+    <string name="unknown_source">未开启“未知来源”。请在安全设置中手动开启后重新打开 APK。</string>
+    <string name="security">安全设置</string>
+    <string name="invalid_apk">无法读取安装包。请检查文件、读取权限和 Android 4.4 兼容性。</string>
+    <string name="no_space">可用存储空间不足</string>
+    <string name="no_package">找不到要卸载的应用</string>
+    <string name="package_changed">应用已发生变化，请重新操作。</string>
+    <string name="preparing">正在读取应用信息…</string>
+    <string name="working">正在处理，请稍候…</string>
+    <string name="operation_failed">系统未能执行此操作，请检查权限和系统版本。</string>
+    <string name="result_failed">%1$s失败（%2$d）</string>
+    <string name="result_ok">%1$s成功</string>
+    <string name="signature_conflict">签名与已安装版本不一致，无法更新。</string>
+    <string name="version_too_low">不允许降级安装</string>
+    <string name="timed_out">尚未收到系统结果，请检查应用列表。</string>
+    <string name="version_info">版本 %1$s</string>
+    <string name="confirm_package">%1$s\n%2$s\n%3$s</string>
+</resources>

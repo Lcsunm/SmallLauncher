@@ -1,0 +1,14 @@
+<resources>
+    <bool name="kitkat_installer">true</bool>
+    <style name="PackageDialog" parent="android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.65</item>
+    </style>
+    <color name="list_background">#161920</color>
+    <style name="AppTheme" parent="android:style/Theme.Holo.Light.NoActionBar">
+        <item name="android:windowBackground">@color/list_background</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
